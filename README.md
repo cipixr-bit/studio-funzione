@@ -1,5 +1,9 @@
 # 📈 Studio di funzione
 
+[![Apri l'app](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://studio-funzione-j3bfgp6nanxhofq7sdhkzn.streamlit.app/)
+
+👉 **Provalo subito online, senza installare niente:** [apri l'app](https://studio-funzione-j3bfgp6nanxhofq7sdhkzn.streamlit.app/)
+
 Un programma in Python che fa lo **studio completo di una funzione** e mostra **tutti i passaggi**, come si fa sul quaderno.
 
 Scrivi una funzione, per esempio `(x^2-1)/(x-2)`, e il programma calcola:
@@ -13,7 +17,17 @@ Scrivi una funzione, per esempio `(x^2-1)/(x-2)`, e il programma calcola:
 7. **Derivata seconda**: concavità e flessi
 8. **Grafico** della funzione, con asintoti e punti notevoli
 
-## Requisiti
+## Usarlo online
+
+Apri il link: **[Studio di funzione online](https://studio-funzione-j3bfgp6nanxhofq7sdhkzn.streamlit.app/)**. Funziona nel browser, anche dal telefono.
+
+Se la pagina non viene usata per qualche giorno, l'app va in pausa. In quel caso premi il pulsante per riattivarla e aspetta qualche secondo.
+
+## Usarlo sul proprio computer
+
+Se preferisci scaricarlo ed eseguirlo da te, ecco cosa serve.
+
+### Requisiti
 
 - Python 3.13 o superiore
 - [uv](https://docs.astral.sh/uv/), il programma che installa le librerie necessarie
