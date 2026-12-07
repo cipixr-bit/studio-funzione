@@ -1,7 +1,7 @@
 [project]
 name = "studio-funzione"
 version = "0.1.0"
-description = "Add your description here"
+description = "Studio completo di una funzione con tutti i passaggi"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [

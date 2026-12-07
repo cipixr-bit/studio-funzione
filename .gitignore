@@ -11,3 +11,8 @@ wheels/
 .DS_Store
 
 
+
+# File con chiavi o password (da non pubblicare mai)
+.env
+.env.*
+.streamlit/secrets.toml
